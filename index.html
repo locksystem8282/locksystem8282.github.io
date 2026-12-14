@@ -54,6 +54,9 @@
   @media (max-width:359px){.wrap{padding:0 16px}}
   section{scroll-margin-top:56px}
   :focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+  /* 아이콘 SVG 기본 크기 — viewBox만 있고 width/height가 없으면 300x150으로 커지는 것을 막는다.
+     개별 아이콘은 아래 클래스 규칙(.btn svg 등)이 더 높은 우선순위로 크기를 덮어쓴다. */
+  svg{width:16px; height:16px; flex:0 0 auto}
 
   /* ================= header ================= */
   .site-head{
@@ -162,7 +165,7 @@
     white-space:nowrap;
   }
   .btn-text span{white-space:nowrap; display:inline-block}
-  .btn-text svg{flex:0 0 auto}
+  .btn-text svg{width:16px; height:16px; flex:0 0 16px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
   .btn-text:hover{border-bottom-color:var(--ink)}
   /* 좁은 화면: 전화·시공사례보기 두 버튼을 한 줄에 나란히, 라벨은 절대 줄바꿈 없이 */
   .btn .btn-extra{display:inline}
@@ -508,7 +511,7 @@
 <header class="site-head">
   <div class="wrap">
     <a class="wordmark" href="#top" aria-label="열쇠전문시스템 홈">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="3.4"/><path d="M12 12.4V20"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="3.4"/><path d="M12 12.4V20"/></svg>
       <span>
         <span class="wm-txt">열쇠전문시스템</span>
         <span class="wm-sub">Doorlock · Video · Access</span>
@@ -521,7 +524,7 @@
       <a href="#faq">FAQ</a>
     </nav>
     <a class="head-call" href="tel:01040034109">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
       <span>010-4003-4109</span>
     </a>
   </div>
@@ -556,12 +559,12 @@
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="tel:01040034109" aria-label="010-4003-4109로 전화 상담">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
               <span>010-4003-4109<span class="btn-extra"> 전화</span></span>
             </a>
             <a class="btn-text" href="#works">
               <span>시공 사례 보기</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13"/><path d="M12.5 6.5L19 12l-6.5 5.5"/></svg>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h13"/><path d="M12.5 6.5L19 12l-6.5 5.5"/></svg>
             </a>
           </div>
           <ul class="hero-specs">
@@ -1539,7 +1542,7 @@
           <summary>
             <span class="q-idx">Q1</span>
             <span class="q-txt">가격은 어떻게 알 수 있나요?</span>
-            <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
           <div class="ans">문 종류(철문·목문·유리문)와 기존 타공 상태에 따라 금액이 달라집니다. 사진 몇 장이나 전화 한 통으로 <b>현장에 맞는 견적</b>을 바로 안내해 드리고, 방문 후 금액을 더 얹지 않습니다.</div>
         </details>
@@ -1548,7 +1551,7 @@
           <summary>
             <span class="q-idx">Q2</span>
             <span class="q-txt">우리 집 도어락도 A/S가 되나요?</span>
-            <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
           <div class="ans">삼성·직방·현대·코맥스·락프로 도어락과 제일전기 전자식 스위치는 공식 A/S 지정 대리점으로 접수합니다. 브랜드와 모델명만 알려주시면 됩니다.</div>
         </details>
@@ -1557,7 +1560,7 @@
           <summary>
             <span class="q-idx">Q3</span>
             <span class="q-txt">출장 가능한 지역이 어디까지인가요?</span>
-            <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
           <div class="ans">인천 전 지역, 시흥(정왕·배곧·은계·목감), 부천, 김포입니다. 그 밖의 지역은 전화로 확인해 주세요.</div>
         </details>
@@ -1566,7 +1569,7 @@
           <summary>
             <span class="q-idx">Q4</span>
             <span class="q-txt">기존 도어락 철거와 문 구멍 마감도 되나요?</span>
-            <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
           <div class="ans">철거는 시공에 포함됩니다. 기존 타공이 크면 보강판·마감판으로 가려드리고, 현장 상태를 보고 방법을 정합니다.</div>
         </details>
@@ -1575,7 +1578,7 @@
           <summary>
             <span class="q-idx">Q5</span>
             <span class="q-txt">비밀번호 변경은 어떻게 하나요?</span>
-            <span class="arw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
           <div class="ans">설치할 때 모델별 변경 방법을 직접 알려드리고, 필요하면 전화로 다시 안내해 드립니다. 초기 비밀번호는 <b>설치 직후 바꾸는 것</b>을 권합니다.</div>
         </details>
@@ -1622,11 +1625,11 @@
 <div class="dock">
   <div class="dock-in">
     <a class="dock-call" href="tel:01040034109">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 3.6h2.4l1.2 3-1.7 1.2a11.4 11.4 0 005.5 5.5l1.2-1.7 3 1.2v2.4a2 2 0 01-2.2 2A15.6 15.6 0 014.4 5.8a2 2 0 012-2.2z"/></svg>
       <span>010-4003-4109 전화 상담</span>
     </a>
     <a class="dock-view" href="#works" aria-label="시공 사례 보기">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M3.5 15.5l4.6-4.6 3.5 3.5 3-3 6.4 6.4"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M3.5 15.5l4.6-4.6 3.5 3.5 3-3 6.4 6.4"/></svg>
     </a>
   </div>
 </div>
@@ -1635,7 +1638,7 @@
   <div class="lb-top">
     <span class="lb-count" id="lbCount">01 / 77</span>
     <button class="lb-close" type="button" id="lbClose" aria-label="닫기">
-      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
   <div class="lb-stage"><img id="lbImg" alt=""></div>
@@ -1647,10 +1650,10 @@
     </div>
     <div class="lb-nav">
       <button class="lb-btn" type="button" id="lbPrev" aria-label="이전 사진">
-        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
       </button>
       <button class="lb-btn" type="button" id="lbNext" aria-label="다음 사진">
-        <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
       </button>
     </div>
   </div>
