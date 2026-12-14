@@ -192,6 +192,11 @@
     overflow:hidden; border:1px solid var(--line); border-radius:var(--radius); background:#F3F4F6;
   }
   .hero-figure img{width:100%; height:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 42%}
+  /* 히어로가 명함(가로 약 1.65:1)일 때: 원본 비율 그대로, 네 모서리와 글자가 잘리지 않게 */
+  .hero-figure.card .ph{border:1px solid #E5E7EB; background:#fff}
+  .hero-figure.card img{
+    height:auto; aspect-ratio:1200 / 727; object-fit:contain; object-position:center; background:#fff;
+  }
   .hero-figure figcaption{
     display:flex; align-items:center; gap:8px; margin-top:10px;
     font-size:11.5px; letter-spacing:-.005em; color:var(--body-dim);
@@ -424,6 +429,11 @@
     border-bottom:1px solid rgba(255,255,255,.22); padding-bottom:2px; align-self:flex-start;
   }
   .f-call a:hover{border-bottom-color:#fff}
+  .f-call a.f-tel-sub{
+    margin-top:4px; font-size:13px; letter-spacing:-.005em; color:#9CA3AF;
+    border-bottom:0; padding-bottom:0;
+  }
+  .f-call a.f-tel-sub:hover{color:#fff}
   .f-reg{display:grid; grid-template-columns:minmax(0,1fr); gap:0; margin-top:22px}
   .f-reg > div{
     display:flex; align-items:baseline; justify-content:space-between; gap:16px;
@@ -574,11 +584,11 @@
           </ul>
         </div>
 
-        <figure class="hero-figure">
+        <figure class="hero-figure card">
           <div class="ph">
-            <img src="images/lockpro-h5000.jpg" alt="시흥 정왕동 현장에 설치한 락프로 H5000 푸시풀 도어락" width="860" height="1148">
+            <img src="images/namecard.png" alt="열쇠전문시스템 이진호 대표 명함 — 도어락·비디오폰·출입통제·인터폰, T 032-818-5558, M 010-4003-4109" width="1200" height="727">
           </div>
-          <figcaption><span>시흥 정왕동 · 락프로 H5000 푸시풀</span><i aria-hidden="true"></i><span class="code">LOCK</span></figcaption>
+          <figcaption><span>열쇠전문시스템 공식 명함</span><i aria-hidden="true"></i><span class="code">T 032-818-5558</span></figcaption>
         </figure>
       </div>
     </div>
@@ -1608,6 +1618,7 @@
       <div class="f-call">
         <span class="lbl">전화 상담</span>
         <a href="tel:01040034109">010-4003-4109</a>
+        <a class="f-tel-sub" href="tel:0328185558">T 032-818-5558</a>
       </div>
     </div>
 
