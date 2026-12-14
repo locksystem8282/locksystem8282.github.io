@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>열쇠전문시스템 | 인천·경기도 도어락·비디오폰·출입통제</title>
-<meta name="description" content="인천·경기도 도어락·비디오폰·출입통제 시공. 삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점. 실제 시공 사진으로 확인하시고 전화 한 통이면 현장에 맞춘 견적을 안내합니다.">
+<title>열쇠전문시스템 | 인천·시흥·부천·김포 도어락·비디오폰·출입통제</title>
+<meta name="description" content="인천·시흥·부천·김포 전 지역 도어락·비디오폰·출입통제 시공. 삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점. 실제 시공 사진으로 확인하시고 전화 한 통이면 현장에 맞춘 견적을 안내합니다.">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="열쇠전문시스템">
-<meta property="og:title" content="열쇠전문시스템 | 인천·경기도 도어락·비디오폰·출입통제">
-<meta property="og:description" content="삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점. 인천·경기도 현장에서 직접 시공합니다.">
+<meta property="og:title" content="열쇠전문시스템 | 인천·시흥·부천·김포 도어락·비디오폰·출입통제">
+<meta property="og:description" content="삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점. 인천·시흥·부천·김포 현장에서 직접 시공합니다.">
 <meta property="og:url" content="https://locksystem8282.github.io/">
 <meta property="og:image" content="https://locksystem8282.github.io/images/lockpro-h5000.jpg">
 <link rel="canonical" href="https://locksystem8282.github.io/">
@@ -341,26 +341,47 @@
   }
 
   /* ================= service ================= */
-  .service{display:grid; grid-template-columns:minmax(0,1fr); gap:36px}
+  .service{display:grid; grid-template-columns:minmax(0,1fr); gap:0}
   .block-head{display:flex; align-items:baseline; gap:10px; padding-bottom:10px; border-bottom:1px solid var(--ink)}
   .block-head .b-idx{font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; color:var(--accent)}
   .block-head h3{color:var(--ink); font-size:15px; font-weight:700; letter-spacing:-.03em}
-  .block-head .b-note{margin-left:auto; font-size:11.5px; color:var(--body-dim); letter-spacing:-.01em; white-space:nowrap}
+  .block-head .b-note{margin-left:auto; font-size:11.5px; color:var(--body-dim); letter-spacing:-.01em; text-align:right}
+  .brands{display:grid; grid-template-columns:minmax(0,1fr); column-gap:34px}
   .brands li{
-    display:flex; align-items:center; justify-content:space-between; gap:16px;
-    padding:12px 0; border-bottom:1px solid var(--line);
+    display:flex; align-items:center; justify-content:space-between; gap:16px; min-width:0;
+    padding:11px 0; border-bottom:1px solid var(--line);
   }
   .brands .b-name{color:var(--ink); font-size:14.5px; font-weight:600; letter-spacing:-.02em}
-  .brands .b-type{font-size:12.5px; color:var(--body-dim); text-align:right; letter-spacing:-.01em}
-  .areas li{
-    display:grid; grid-template-columns:44px minmax(0,1fr); gap:12px; align-items:baseline;
-    padding:12px 0; border-bottom:1px solid var(--line);
+  .brands .b-type{font-size:12.5px; color:var(--body-dim); text-align:right; letter-spacing:-.01em; white-space:nowrap}
+
+  /* ================= 출장 가능 지역 ================= */
+  .regional{margin-top:44px}
+  .areas{display:grid; grid-template-columns:minmax(0,1fr)}
+  .area{min-width:0; padding:18px 0 4px; border-top:1px solid var(--line)}
+  .area-head{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap}
+  .area-city{color:var(--ink); font-size:14.5px; font-weight:700; letter-spacing:-.03em}
+  .area-meta{font-family:var(--mono); font-size:10px; letter-spacing:.04em; color:var(--body-dim)}
+  .area-rows{margin-top:8px}
+  .area-rows li{display:grid; grid-template-columns:72px minmax(0,1fr); gap:10px; align-items:baseline; padding:4px 0}
+  .area-rows .gu{color:var(--ink); font-size:13.5px; font-weight:600; letter-spacing:-.02em; white-space:nowrap}
+  .dongs{font-size:13.5px; line-height:1.8; color:var(--body); letter-spacing:-.012em; word-break:keep-all}
+  .area > .dongs{margin-top:8px}
+  .dongs .tag{
+    display:inline-block; margin-right:6px; padding:0 5px; vertical-align:1px;
+    font-size:10.5px; line-height:1.6; letter-spacing:0;
+    color:var(--body-dim); border:1px solid var(--line-strong); border-radius:3px;
   }
-  .areas .city{color:var(--ink); font-size:13.5px; font-weight:600; letter-spacing:-.02em; white-space:nowrap}
-  .areas .dist{font-size:13px; color:var(--body); line-height:1.6; letter-spacing:-.015em; word-break:keep-all}
   .block-foot{margin-top:14px; font-size:12.5px; color:var(--body-dim); line-height:1.65; letter-spacing:-.01em; word-break:keep-all}
-  @media (min-width:820px){
-    .service{grid-template-columns:repeat(2,minmax(0,1fr)); gap:56px}
+  @media (min-width:640px){
+    .brands{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (min-width:900px){
+    .brands{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .areas{grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:40px}
+    .area{padding-top:20px; padding-bottom:8px}
+    .area-wide{grid-column:1 / -1; padding-bottom:26px}
+    .area-wide .area-rows{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:40px}
+    .area-wide .area-rows li{padding:3px 0}
   }
 
   /* ================= process ================= */
@@ -579,7 +600,7 @@
           </div>
           <ul class="hero-specs">
             <li>현장 맞춤 견적</li>
-            <li>인천·경기도 출장</li>
+            <li>인천·시흥·부천·김포 출장</li>
             <li>제조사 A/S 직접 접수</li>
           </ul>
         </div>
@@ -1470,7 +1491,7 @@
       </div>
 
       <div class="service">
-        <div>
+        <div class="block">
           <div class="block-head">
             <span class="b-idx">3.1</span>
             <h3>A/S 접수 품목</h3>
@@ -1486,21 +1507,59 @@
           </ul>
           <p class="block-foot">브랜드와 모델명을 알려주시면 접수 여부와 방문 일정을 바로 확인해 드립니다.</p>
         </div>
+      </div>
 
-        <div>
-          <div class="block-head">
-            <span class="b-idx">3.2</span>
-            <h3>출장 가능 지역</h3>
-            <span class="b-note">인천 · 경기</span>
-          </div>
-          <ul class="areas">
-            <li><span class="city">인천</span><span class="dist">전 지역 — 송도 · 연수 · 미추홀 · 남동 · 부평 · 계양 · 서구 · 영종</span></li>
-            <li><span class="city">시흥</span><span class="dist">정왕 · 배곧 · 은계 · 목감</span></li>
-            <li><span class="city">부천</span><span class="dist">전 지역</span></li>
-            <li><span class="city">김포</span><span class="dist">전 지역</span></li>
-          </ul>
-          <p class="block-foot">위 지역은 바로 출장 가능합니다. 그 밖의 지역은 전화로 확인해 주세요.</p>
+      <div class="regional">
+        <div class="block-head">
+          <span class="b-idx">3.2</span>
+          <h3>출장 가능 지역</h3>
+          <span class="b-note">인천 · 시흥 · 부천 · 김포 전 지역</span>
         </div>
+
+        <div class="areas">
+          <div class="area area-wide">
+            <div class="area-head">
+              <span class="area-city">인천광역시</span>
+              <span class="area-meta">8개 구 전 지역</span>
+            </div>
+            <ul class="area-rows">
+              <li><span class="gu">연수구</span><span class="dongs">동춘동 · 선학동 · 송도동 · 연수동 · 옥련동 · 청학동</span></li>
+              <li><span class="gu">남동구</span><span class="dongs">간석동 · 고잔동 · 구월동 · 남촌동 · 논현동 · 도림동 · 만수동 · 서창동 · 수산동 · 운연동 · 장수동</span></li>
+              <li><span class="gu">미추홀구</span><span class="dongs">관교동 · 도화동 · 문학동 · 숭의동 · 용현동 · 주안동 · 학익동</span></li>
+              <li><span class="gu">부평구</span><span class="dongs">갈산동 · 구산동 · 부개동 · 부평동 · 산곡동 · 삼산동 · 십정동 · 일신동 · 청천동</span></li>
+              <li><span class="gu">계양구</span><span class="dongs">갈현동 · 계산동 · 귤현동 · 노오지동 · 다남동 · 동양동 · 둑실동 · 목상동 · 박촌동 · 방축동 · 병방동 · 상야동 · 서운동 · 선주지동 · 오류동 · 용종동 · 이화동 · 임학동 · 작전동 · 장기동 · 평동 · 하야동 · 효성동</span></li>
+              <li><span class="gu">서구</span><span class="dongs">가정동 · 가좌동 · 검암동 · 경서동 · 공촌동 · 금곡동 · 당하동 · 대곡동 · 마전동 · 백석동 · 불로동 · 석남동 · 시천동 · 신현동 · 심곡동 · 연희동 · 오류동 · 왕길동 · 원당동 · 원창동 · 청라동</span></li>
+              <li><span class="gu">중구</span><span class="dongs"><span class="tag">원도심</span>신포동 · 연안동 · 신흥동 · 도원동 · 율목동 · 동인천동 · 개항동 · 북성동 · 송월동<br><span class="tag">영종·용유</span>영종동 · 운서동 · 운남동 · 운북동 · 중산동 · 을왕동 · 남북동 · 덕교동 · 용유동 · 무의동</span></li>
+              <li><span class="gu">동구</span><span class="dongs">금곡동 · 만석동 · 송림동 · 송현동 · 창영동 · 화수동 · 화평동</span></li>
+            </ul>
+          </div>
+          <div class="area">
+            <div class="area-head">
+              <span class="area-city">시흥시</span>
+              <span class="area-meta">31개 동</span>
+            </div>
+            <p class="dongs">거모동 · 과림동 · 광석동 · 군자동 · 금이동 · 논곡동 · 능곡동 · 대야동 · 도창동 · 매화동 · 목감동 · 무지내동 · 물왕동 · 미산동 · 방산동 · 배곧동 · 산현동 · 신천동 · 신현동 · 안현동 · 월곶동 · 은행동 · 장곡동 · 장현동 · 정왕동 · 조남동 · 죽율동 · 포동 · 하상동 · 하중동 · 화정동</p>
+          </div>
+          <div class="area">
+            <div class="area-head">
+              <span class="area-city">부천시</span>
+              <span class="area-meta">3개 구 전 지역</span>
+            </div>
+            <ul class="area-rows">
+              <li><span class="gu">원미구</span><span class="dongs">도당동 · 상동 · 소사동 · 심곡동 · 약대동 · 역곡동 · 원미동 · 중동 · 춘의동</span></li>
+              <li><span class="gu">소사구</span><span class="dongs">계수동 · 괴안동 · 범박동 · 소사본동 · 송내동 · 심곡본동 · 옥길동</span></li>
+              <li><span class="gu">오정구</span><span class="dongs">고강동 · 내동 · 대장동 · 삼정동 · 성곡동 · 여월동 · 오정동 · 원종동 · 작동</span></li>
+            </ul>
+          </div>
+          <div class="area">
+            <div class="area-head">
+              <span class="area-city">김포시</span>
+              <span class="area-meta">동 9 · 읍 3 · 면 3</span>
+            </div>
+            <p class="dongs">감정동 · 걸포동 · 구래동 · 마산동 · 북변동 · 사우동 · 운양동 · 장기동 · 풍무동 · 고촌읍 · 양촌읍 · 통진읍 · 대곶면 · 월곶면 · 하성면</p>
+          </div>
+        </div>
+        <p class="block-foot">인천은 8개 구 전 지역, 시흥·부천·김포는 동·읍·면 전 지역까지 출장합니다. 1가·2가처럼 번호가 붙은 동(예: 송월동3가)도 모두 포함되며, 강화·옹진 섬 지역과 그 밖의 지역은 전화로 확인해 주세요.</p>
       </div>
     </div>
   </section>
@@ -1572,7 +1631,7 @@
             <span class="q-txt">출장 가능한 지역이 어디까지인가요?</span>
             <span class="arw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
           </summary>
-          <div class="ans">인천 전 지역, 시흥(정왕·배곧·은계·목감), 부천, 김포입니다. 그 밖의 지역은 전화로 확인해 주세요.</div>
+          <div class="ans">인천 8개 구 전 지역, 시흥·부천·김포 전 지역입니다. 3.2 출장 가능 지역에 동·읍·면까지 정리해 두었습니다. 강화·옹진 섬 지역과 그 밖의 지역은 전화로 확인해 주세요.</div>
         </details>
 
         <details>
@@ -1629,7 +1688,7 @@
       <div><dt>A/S 지정</dt><dd>삼성 · 직방 · 현대 · 코맥스 · 락프로</dd></div>
     </dl>
 
-    <p class="copy">© 2026 열쇠전문시스템. 인천·경기도 출장 시공.</p>
+    <p class="copy">© 2026 열쇠전문시스템. 인천·시흥·부천·김포 전 지역 출장 시공.</p>
   </div>
 </footer>
 
@@ -1817,10 +1876,10 @@
   "name": "열쇠전문시스템",
   "url": "https://locksystem8282.github.io/",
   "image": "https://locksystem8282.github.io/images/lockpro-h5000.jpg",
-  "description": "인천·경기도 도어락·비디오폰·출입통제 시공. 삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점.",
+  "description": "인천·시흥·부천·김포 전 지역 도어락·비디오폰·출입통제 시공. 삼성·직방·현대·코맥스·락프로 도어락 공식 A/S 지정 대리점.",
   "telephone": "+82-10-4003-4109",
   "founder": "이진호",
-  "areaServed": ["인천광역시", "시흥시", "부천시", "김포시"],
+  "areaServed": ["인천광역시", "인천 연수구", "인천 남동구", "인천 미추홀구", "인천 부평구", "인천 계양구", "인천 서구", "인천 중구", "인천 동구", "시흥시", "부천시", "김포시"],
   "knowsAbout": ["도어락 설치", "비디오폰 교체", "출입통제", "문고리 교체", "도어락 A/S"]
 }
 </script>
