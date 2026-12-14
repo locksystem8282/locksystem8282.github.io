@@ -288,6 +288,26 @@
     .work p{font-size:12.5px}
   }
 
+
+  /* ================= more button ================= */
+  .more-wrap{display:flex; flex-direction:column; align-items:center; gap:12px; margin-top:34px}
+  .more-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    width:100%; max-width:420px; height:50px; padding:0 18px;
+    border:1px solid var(--line-strong); border-radius:var(--radius);
+    background:var(--paper); color:var(--ink);
+    font-size:14.5px; font-weight:600; letter-spacing:-.02em; cursor:pointer;
+    transition:border-color .15s ease, background .15s ease;
+  }
+  .more-btn:hover{border-color:var(--ink)}
+  .more-btn .n{font-family:var(--mono); font-size:11.5px; color:var(--accent); letter-spacing:0}
+  .more-all{
+    font-size:12.5px; color:var(--body-dim); letter-spacing:-.01em;
+    text-decoration:underline; text-underline-offset:3px; cursor:pointer;
+  }
+  .more-all:hover{color:var(--ink)}
+  @media (min-width:900px){.more-wrap{margin-top:44px}}
+
   /* ================= reviews ================= */
   .reviews{display:grid; grid-template-columns:minmax(0,1fr); gap:0}
   .review{padding:20px 0 22px; border-top:1px solid var(--line); min-width:0}
@@ -567,15 +587,15 @@
       <div class="sec-head">
         <span class="idx">01</span>
         <h2>실제 시공 사례</h2>
-        <p>현장에서 직접 촬영한 실제 시공 사례입니다. 사진을 누르면 크게 보실 수 있습니다.</p>
+        <p>현장에서 직접 촬영한 실제 시공 사례 77장입니다. 사진을 누르면 크게 보실 수 있습니다.</p>
       </div>
 
       <div class="filters" role="group" aria-label="시공 사례 분류">
-        <button class="flt" type="button" data-filter="all" aria-pressed="true">전체<span class="n">11</span></button>
-        <button class="flt" type="button" data-filter="lock" aria-pressed="false">도어락<span class="n">4</span></button>
-        <button class="flt" type="button" data-filter="video" aria-pressed="false">비디오폰<span class="n">3</span></button>
-        <button class="flt" type="button" data-filter="access" aria-pressed="false">출입통제<span class="n">2</span></button>
-        <button class="flt" type="button" data-filter="handle" aria-pressed="false">문고리<span class="n">2</span></button>
+        <button class="flt" type="button" data-filter="all" aria-pressed="true">전체<span class="n">77</span></button>
+        <button class="flt" type="button" data-filter="lock" aria-pressed="false">도어락<span class="n">36</span></button>
+        <button class="flt" type="button" data-filter="video" aria-pressed="false">비디오폰<span class="n">15</span></button>
+        <button class="flt" type="button" data-filter="access" aria-pressed="false">출입통제<span class="n">14</span></button>
+        <button class="flt" type="button" data-filter="handle" aria-pressed="false">문고리<span class="n">12</span></button>
       </div>
 
       <div class="works" id="grid">
@@ -589,51 +609,46 @@
             <p>고장 도어락 철거 후 당일 교체</p>
           </figcaption>
         </figure>
-
-        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lockpro-h5000.jpg" data-title="시흥 정왕동 · 락프로 H5000" data-desc="노후 게이트아이 철거 후 당일 교체, 비밀번호·카드키 인식과 자동 잠금까지 테스트">
-          <button class="shot" type="button" aria-label="시흥 정왕동 락프로 H5000 사진 크게 보기">
-            <img src="images/lockpro-h5000.jpg" alt="락프로 H5000 푸시풀 도어락 설치 모습" loading="lazy" width="860" height="1148">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">02</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
-            <h3>시흥 정왕동 · 락프로 H5000</h3>
-            <p>게이트아이 철거 후 당일 교체</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/samsung-pushpull.jpg" data-title="삼성 푸시풀 디지털도어락" data-desc="아파트 현관 스틸도어에 설치한 손잡이형 푸시풀 도어락">
-          <button class="shot" type="button" aria-label="삼성 푸시풀 도어락 사진 크게 보기">
-            <img src="images/samsung-pushpull.jpg" alt="삼성 푸시풀 디지털도어락 설치 모습" loading="lazy" width="860" height="1060">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">03</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
-            <h3>삼성 푸시풀 도어락</h3>
-            <p>아파트 현관 스틸도어 시공</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/white-doorlock.jpg" data-title="화이트 컬러 도어락" data-desc="화이트 도어에 맞춰 설치한 도어락, 문틀 마감까지 맞춤 시공">
-          <button class="shot" type="button" aria-label="화이트 컬러 도어락 사진 크게 보기">
-            <img src="images/white-doorlock.jpg" alt="화이트 컬러 디지털도어락 설치 모습" loading="lazy" width="860" height="860">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">04</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
-            <h3>화이트 컬러 도어락</h3>
-            <p>문틀 마감까지 맞춘 설치</p>
-          </figcaption>
-        </figure>
-
         <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/kocom-kcv-x431.jpg" data-title="시흥 정왕동 진로아파트 · 코콤 KCV-X431" data-desc="구형 삼성 인터폰 철거 후 코콤 4.3인치 비디오폰 KCV-X431과 도어카메라 KC-X81 세트로 교체">
           <button class="shot" type="button" aria-label="코콤 KCV-X431 비디오폰 사진 크게 보기">
             <img src="images/kocom-kcv-x431.jpg" alt="코콤 KCV-X431 비디오폰 설치 전 제품 모습" loading="lazy" width="860" height="1112">
           </button>
           <figcaption>
-            <div class="meta"><span class="num">05</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <div class="meta"><span class="num">02</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
             <h3>정왕동 진로아파트 · 코콤 KCV-X431</h3>
             <p>구형 삼성 인터폰 → 4.3인치 교체</p>
           </figcaption>
         </figure>
-
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-control-keypad.jpg" data-title="상가 출입통제 키패드 + 인터폰" data-desc="비밀번호·카드 인식 리더기와 인터폰을 함께 시공하고 문열림 연동까지 확인">
+          <button class="shot" type="button" aria-label="상가 출입통제 키패드 사진 크게 보기">
+            <img src="images/access-control-keypad.jpg" alt="상가 출입통제 키패드 리더기와 인터폰" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">03</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>상가 출입통제 키패드 + 인터폰</h3>
+            <p>리더기·인터폰 동시 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/door-handle-lever.jpg" data-title="방문 레버 손잡이 + 보조키 실린더" data-desc="노후 손잡이를 레버형으로 교체하고 실린더·래치까지 세트로 시공">
+          <button class="shot" type="button" aria-label="방문 레버 손잡이 사진 크게 보기">
+            <img src="images/door-handle-lever.jpg" alt="교체한 방문 레버 손잡이와 보조키 실린더" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">04</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>레버 손잡이 + 보조키 실린더</h3>
+            <p>실린더·래치 세트 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lockpro-h5000.jpg" data-title="시흥 정왕동 · 락프로 H5000" data-desc="노후 게이트아이 철거 후 당일 교체, 비밀번호·카드키 인식과 자동 잠금까지 테스트">
+          <button class="shot" type="button" aria-label="시흥 정왕동 락프로 H5000 사진 크게 보기">
+            <img src="images/lockpro-h5000.jpg" alt="락프로 H5000 푸시풀 도어락 설치 모습" loading="lazy" width="860" height="1148">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">05</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>시흥 정왕동 · 락프로 H5000</h3>
+            <p>게이트아이 철거 후 당일 교체</p>
+          </figcaption>
+        </figure>
         <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/kocom-videophone.jpg" data-title="코콤 비디오폰 실내기" data-desc="설치 후 현관 카메라 화면과 호출·통화까지 현장에서 테스트">
           <button class="shot" type="button" aria-label="코콤 비디오폰 실내기 사진 크게 보기">
             <img src="images/kocom-videophone.jpg" alt="벽에 설치된 코콤 비디오폰 실내기" loading="lazy" width="860" height="644">
@@ -644,61 +659,723 @@
             <p>설치 후 화면·통화 현장 테스트</p>
           </figcaption>
         </figure>
-
-        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/commax-videophone.jpg" data-title="코맥스 CAV-43MG 비디오폰" data-desc="설치 전 제품 검수, 실내기와 도어카메라 세트 구성과 설명서 확인">
-          <button class="shot" type="button" aria-label="코맥스 CAV-43MG 비디오폰 사진 크게 보기">
-            <img src="images/commax-videophone.jpg" alt="코맥스 CAV-43MG 비디오폰 실내기와 설치 설명서" loading="lazy" width="860" height="1147">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">07</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
-            <h3>코맥스 CAV-43MG 비디오폰</h3>
-            <p>설치 전 제품 검수 · 세트 구성</p>
-          </figcaption>
-        </figure>
-
-        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-control-keypad.jpg" data-title="상가 출입통제 키패드 + 인터폰" data-desc="비밀번호·카드 인식 리더기와 인터폰을 함께 시공하고 문열림 연동까지 확인">
-          <button class="shot" type="button" aria-label="상가 출입통제 키패드 사진 크게 보기">
-            <img src="images/access-control-keypad.jpg" alt="상가 출입통제 키패드 리더기와 인터폰" loading="lazy" width="860" height="1147">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">08</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
-            <h3>상가 출입통제 키패드 + 인터폰</h3>
-            <p>리더기·인터폰 동시 시공</p>
-          </figcaption>
-        </figure>
-
         <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/shop-glassdoor-lock.jpg" data-title="상가 유리문 디지털 도어락" data-desc="양문형 유리문 프레임에 맞춰 타공·설치하고 자동 잠금까지 세팅">
           <button class="shot" type="button" aria-label="상가 유리문 디지털 도어락 사진 크게 보기">
             <img src="images/shop-glassdoor-lock.jpg" alt="상가 유리문에 설치된 디지털 도어락" loading="lazy" width="860" height="860">
           </button>
           <figcaption>
-            <div class="meta"><span class="num">09</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <div class="meta"><span class="num">07</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
             <h3>상가 유리문 디지털 도어락</h3>
             <p>유리문 프레임 타공 후 시공</p>
           </figcaption>
         </figure>
-
-        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/door-handle-lever.jpg" data-title="방문 레버 손잡이 + 보조키 실린더" data-desc="노후 손잡이를 레버형으로 교체하고 실린더·래치까지 세트로 시공">
-          <button class="shot" type="button" aria-label="방문 레버 손잡이 사진 크게 보기">
-            <img src="images/door-handle-lever.jpg" alt="교체한 방문 레버 손잡이와 보조키 실린더" loading="lazy" width="860" height="860">
-          </button>
-          <figcaption>
-            <div class="meta"><span class="num">10</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
-            <h3>레버 손잡이 + 보조키 실린더</h3>
-            <p>실린더·래치 세트 교체</p>
-          </figcaption>
-        </figure>
-
         <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/door-handle-black.jpg" data-title="무광 블랙 레버 손잡이" data-desc="화이트 도어에 맞춘 무광 블랙 레버 손잡이 교체">
           <button class="shot" type="button" aria-label="무광 블랙 레버 손잡이 사진 크게 보기">
             <img src="images/door-handle-black.jpg" alt="화이트 도어에 설치된 무광 블랙 레버 손잡이" loading="lazy" width="860" height="1147">
           </button>
           <figcaption>
-            <div class="meta"><span class="num">11</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <div class="meta"><span class="num">08</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
             <h3>무광 블랙 레버 손잡이</h3>
             <p>화이트 도어에 맞춘 마감</p>
           </figcaption>
         </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/samsung-pushpull.jpg" data-title="삼성 푸시풀 디지털도어락" data-desc="아파트 현관 스틸도어에 설치한 손잡이형 푸시풀 도어락">
+          <button class="shot" type="button" aria-label="삼성 푸시풀 도어락 사진 크게 보기">
+            <img src="images/samsung-pushpull.jpg" alt="삼성 푸시풀 디지털도어락 설치 모습" loading="lazy" width="860" height="1060">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">09</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 푸시풀 도어락</h3>
+            <p>아파트 현관 스틸도어 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/commax-videophone.jpg" data-title="코맥스 CAV-43MG 비디오폰" data-desc="설치 전 제품 검수, 실내기와 도어카메라 세트 구성과 설명서 확인">
+          <button class="shot" type="button" aria-label="코맥스 CAV-43MG 비디오폰 사진 크게 보기">
+            <img src="images/commax-videophone.jpg" alt="코맥스 CAV-43MG 비디오폰 실내기와 설치 설명서" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">10</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>코맥스 CAV-43MG 비디오폰</h3>
+            <p>설치 전 제품 검수 · 세트 구성</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-01.jpg" data-title="유리문 번호키 키패드" data-desc="설치 후 키패드 인식 확인">
+          <button class="shot" type="button" aria-label="유리문 번호키 키패드 사진 크게 보기">
+            <img src="images/access-01.jpg" alt="유리문 번호키 키패드 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">11</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>유리문 번호키 키패드</h3>
+            <p>설치 후 키패드 인식 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-01.jpg" data-title="골드 레버 + 실린더" data-desc="손잡이·실린더 세트 교체">
+          <button class="shot" type="button" aria-label="골드 레버 + 실린더 사진 크게 보기">
+            <img src="images/handle-01.jpg" alt="골드 레버 + 실린더 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">12</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>골드 레버 + 실린더</h3>
+            <p>손잡이·실린더 세트 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/white-doorlock.jpg" data-title="화이트 컬러 도어락" data-desc="화이트 도어에 맞춰 설치한 도어락, 문틀 마감까지 맞춤 시공">
+          <button class="shot" type="button" aria-label="화이트 컬러 도어락 사진 크게 보기">
+            <img src="images/white-doorlock.jpg" alt="화이트 컬러 디지털도어락 설치 모습" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">13</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>화이트 컬러 도어락</h3>
+            <p>문틀 마감까지 맞춘 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-01.jpg" data-title="코맥스 도어카메라" data-desc="현관 외벽 카메라 교체">
+          <button class="shot" type="button" aria-label="코맥스 도어카메라 사진 크게 보기">
+            <img src="images/video-01.jpg" alt="코맥스 도어카메라 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">14</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>코맥스 도어카메라</h3>
+            <p>현관 외벽 카메라 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-02.jpg" data-title="상가 자동문 시공 현장" data-desc="유리 자동문 출입통제 시공">
+          <button class="shot" type="button" aria-label="상가 자동문 시공 현장 사진 크게 보기">
+            <img src="images/access-02.jpg" alt="상가 자동문 시공 현장 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">15</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>상가 자동문 시공 현장</h3>
+            <p>유리 자동문 출입통제 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-02.jpg" data-title="보조키 실린더 + 키" data-desc="실린더 교체 후 키 전달">
+          <button class="shot" type="button" aria-label="보조키 실린더 + 키 사진 크게 보기">
+            <img src="images/handle-02.jpg" alt="보조키 실린더 + 키 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">16</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>보조키 실린더 + 키</h3>
+            <p>실린더 교체 후 키 전달</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-01.jpg" data-title="삼성 스마트 도어락" data-desc="아파트 현관 도어락 교체">
+          <button class="shot" type="button" aria-label="삼성 스마트 도어락 사진 크게 보기">
+            <img src="images/lock-01.jpg" alt="삼성 스마트 도어락 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">17</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 스마트 도어락</h3>
+            <p>아파트 현관 도어락 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-02.jpg" data-title="공동현관 로비폰" data-desc="공동현관 인터폰·키패드 시공">
+          <button class="shot" type="button" aria-label="공동현관 로비폰 사진 크게 보기">
+            <img src="images/video-02.jpg" alt="공동현관 로비폰 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">18</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>공동현관 로비폰</h3>
+            <p>공동현관 인터폰·키패드 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-03.jpg" data-title="상가 외관 · 출입문" data-desc="출입통제 설치 완료">
+          <button class="shot" type="button" aria-label="상가 외관 · 출입문 사진 크게 보기">
+            <img src="images/access-03.jpg" alt="상가 외관 · 출입문 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">19</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>상가 외관 · 출입문</h3>
+            <p>출입통제 설치 완료</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-03.jpg" data-title="레버 + 래치 마감" data-desc="래치·스트라이크 맞춤">
+          <button class="shot" type="button" aria-label="레버 + 래치 마감 사진 크게 보기">
+            <img src="images/handle-03.jpg" alt="레버 + 래치 마감 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">20</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>레버 + 래치 마감</h3>
+            <p>래치·스트라이크 맞춤</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-02.jpg" data-title="삼성 레버 도어락" data-desc="도어 마감 후 잠금 확인">
+          <button class="shot" type="button" aria-label="삼성 레버 도어락 사진 크게 보기">
+            <img src="images/lock-02.jpg" alt="삼성 레버 도어락 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">21</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 레버 도어락</h3>
+            <p>도어 마감 후 잠금 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-03.jpg" data-title="비디오폰 화면 확인" data-desc="현관 화면·호출 테스트">
+          <button class="shot" type="button" aria-label="비디오폰 화면 확인 사진 크게 보기">
+            <img src="images/video-03.jpg" alt="비디오폰 화면 확인 시공 사진" loading="lazy" width="860" height="645">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">22</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>비디오폰 화면 확인</h3>
+            <p>현관 화면·호출 테스트</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-04.jpg" data-title="상가 유리문 번호키" data-desc="유리문 프레임 타공 후 설치">
+          <button class="shot" type="button" aria-label="상가 유리문 번호키 사진 크게 보기">
+            <img src="images/access-04.jpg" alt="상가 유리문 번호키 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">23</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>상가 유리문 번호키</h3>
+            <p>유리문 프레임 타공 후 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-04.jpg" data-title="레버 + 썸턴" data-desc="안쪽 썸턴 잠금 설치">
+          <button class="shot" type="button" aria-label="레버 + 썸턴 사진 크게 보기">
+            <img src="images/handle-04.jpg" alt="레버 + 썸턴 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">24</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>레버 + 썸턴</h3>
+            <p>안쪽 썸턴 잠금 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-03.jpg" data-title="디지털 키패드 도어락" data-desc="키패드 인식 테스트">
+          <button class="shot" type="button" aria-label="디지털 키패드 도어락 사진 크게 보기">
+            <img src="images/lock-03.jpg" alt="디지털 키패드 도어락 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">25</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 키패드 도어락</h3>
+            <p>키패드 인식 테스트</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-04.jpg" data-title="코맥스 비디오폰 실내기" data-desc="설치 후 메뉴 확인">
+          <button class="shot" type="button" aria-label="코맥스 비디오폰 실내기 사진 크게 보기">
+            <img src="images/video-04.jpg" alt="코맥스 비디오폰 실내기 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">26</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>코맥스 비디오폰 실내기</h3>
+            <p>설치 후 메뉴 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-05.jpg" data-title="유리문 번호키 장착" data-desc="번호키·배선 연결 작업">
+          <button class="shot" type="button" aria-label="유리문 번호키 장착 사진 크게 보기">
+            <img src="images/access-05.jpg" alt="유리문 번호키 장착 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">27</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>유리문 번호키 장착</h3>
+            <p>번호키·배선 연결 작업</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-05.jpg" data-title="레버 손잡이 교체" data-desc="기존 손잡이 철거 후 교체">
+          <button class="shot" type="button" aria-label="레버 손잡이 교체 사진 크게 보기">
+            <img src="images/handle-05.jpg" alt="레버 손잡이 교체 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">28</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>레버 손잡이 교체</h3>
+            <p>기존 손잡이 철거 후 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-04.jpg" data-title="로즈 도어락 + 도어카메라" data-desc="도어락·카메라 동시 시공">
+          <button class="shot" type="button" aria-label="로즈 도어락 + 도어카메라 사진 크게 보기">
+            <img src="images/lock-04.jpg" alt="로즈 도어락 + 도어카메라 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">29</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>로즈 도어락 + 도어카메라</h3>
+            <p>도어락·카메라 동시 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-05.jpg" data-title="화이트 도어카메라" data-desc="현관 외벽 카메라 설치">
+          <button class="shot" type="button" aria-label="화이트 도어카메라 사진 크게 보기">
+            <img src="images/video-05.jpg" alt="화이트 도어카메라 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">30</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>화이트 도어카메라</h3>
+            <p>현관 외벽 카메라 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-06.jpg" data-title="번호키 배선 정리" data-desc="고정 전 배선 정리">
+          <button class="shot" type="button" aria-label="번호키 배선 정리 사진 크게 보기">
+            <img src="images/access-06.jpg" alt="번호키 배선 정리 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">31</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>번호키 배선 정리</h3>
+            <p>고정 전 배선 정리</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-06.jpg" data-title="레버 + 보조키" data-desc="보조키 실린더 시공">
+          <button class="shot" type="button" aria-label="레버 + 보조키 사진 크게 보기">
+            <img src="images/handle-06.jpg" alt="레버 + 보조키 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">32</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>레버 + 보조키</h3>
+            <p>보조키 실린더 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-05.jpg" data-title="삼성 블랙 레버 도어락" data-desc="레버형 도어락 설치">
+          <button class="shot" type="button" aria-label="삼성 블랙 레버 도어락 사진 크게 보기">
+            <img src="images/lock-05.jpg" alt="삼성 블랙 레버 도어락 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">33</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 블랙 레버 도어락</h3>
+            <p>레버형 도어락 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-06.jpg" data-title="코맥스 실내기 마감" data-desc="벽면 마감 후 설치">
+          <button class="shot" type="button" aria-label="코맥스 실내기 마감 사진 크게 보기">
+            <img src="images/video-06.jpg" alt="코맥스 실내기 마감 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">34</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>코맥스 실내기 마감</h3>
+            <p>벽면 마감 후 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-07.jpg" data-title="자동문 구동부 점검" data-desc="자동문 헤더 내부 정비">
+          <button class="shot" type="button" aria-label="자동문 구동부 점검 사진 크게 보기">
+            <img src="images/access-07.jpg" alt="자동문 구동부 점검 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">35</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>자동문 구동부 점검</h3>
+            <p>자동문 헤더 내부 정비</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-07.jpg" data-title="그레이 레버 손잡이" data-desc="레버 손잡이 설치">
+          <button class="shot" type="button" aria-label="그레이 레버 손잡이 사진 크게 보기">
+            <img src="images/handle-07.jpg" alt="그레이 레버 손잡이 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">36</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>그레이 레버 손잡이</h3>
+            <p>레버 손잡이 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-06.jpg" data-title="삼성 레버 · 우드그레인 도어" data-desc="문틀 마감까지 맞춘 설치">
+          <button class="shot" type="button" aria-label="삼성 레버 · 우드그레인 도어 사진 크게 보기">
+            <img src="images/lock-06.jpg" alt="삼성 레버 · 우드그레인 도어 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">37</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 레버 · 우드그레인 도어</h3>
+            <p>문틀 마감까지 맞춘 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-07.jpg" data-title="코맥스 실내기 + 스위치" data-desc="모니터·스위치 배선 정리">
+          <button class="shot" type="button" aria-label="코맥스 실내기 + 스위치 사진 크게 보기">
+            <img src="images/video-07.jpg" alt="코맥스 실내기 + 스위치 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">38</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>코맥스 실내기 + 스위치</h3>
+            <p>모니터·스위치 배선 정리</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-08.jpg" data-title="상가 유리문 출입통제" data-desc="양문 유리문 잠금장치 설치">
+          <button class="shot" type="button" aria-label="상가 유리문 출입통제 사진 크게 보기">
+            <img src="images/access-08.jpg" alt="상가 유리문 출입통제 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">39</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>상가 유리문 출입통제</h3>
+            <p>양문 유리문 잠금장치 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-08.jpg" data-title="골드 레버 · 문 양면" data-desc="안쪽 손잡이까지 맞춤">
+          <button class="shot" type="button" aria-label="골드 레버 · 문 양면 사진 크게 보기">
+            <img src="images/handle-08.jpg" alt="골드 레버 · 문 양면 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">40</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>골드 레버 · 문 양면</h3>
+            <p>안쪽 손잡이까지 맞춤</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-07.jpg" data-title="공동현관 도어락" data-desc="공동현관 출입문 시공">
+          <button class="shot" type="button" aria-label="공동현관 도어락 사진 크게 보기">
+            <img src="images/lock-07.jpg" alt="공동현관 도어락 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">41</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>공동현관 도어락</h3>
+            <p>공동현관 출입문 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-08.jpg" data-title="비디오폰 실내기 설명" data-desc="사용법 안내까지">
+          <button class="shot" type="button" aria-label="비디오폰 실내기 설명 사진 크게 보기">
+            <img src="images/video-08.jpg" alt="비디오폰 실내기 설명 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">42</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>비디오폰 실내기 설명</h3>
+            <p>사용법 안내까지</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-09.jpg" data-title="번호키 키패드 · 야간" data-desc="키패드 인식부 마감">
+          <button class="shot" type="button" aria-label="번호키 키패드 · 야간 사진 크게 보기">
+            <img src="images/access-09.jpg" alt="번호키 키패드 · 야간 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">43</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>번호키 키패드 · 야간</h3>
+            <p>키패드 인식부 마감</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-09.jpg" data-title="골드 레버 마감" data-desc="손잡이·실린더 마감 확인">
+          <button class="shot" type="button" aria-label="골드 레버 마감 사진 크게 보기">
+            <img src="images/handle-09.jpg" alt="골드 레버 마감 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">44</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>골드 레버 마감</h3>
+            <p>손잡이·실린더 마감 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-08.jpg" data-title="유니콘 도어락 · 목문" data-desc="현관 목문 도어락 교체">
+          <button class="shot" type="button" aria-label="유니콘 도어락 · 목문 사진 크게 보기">
+            <img src="images/lock-08.jpg" alt="유니콘 도어락 · 목문 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">45</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>유니콘 도어락 · 목문</h3>
+            <p>현관 목문 도어락 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-09.jpg" data-title="교체 전 구형 인터폰" data-desc="철거 전 상태 확인">
+          <button class="shot" type="button" aria-label="교체 전 구형 인터폰 사진 크게 보기">
+            <img src="images/video-09.jpg" alt="교체 전 구형 인터폰 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">46</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>교체 전 구형 인터폰</h3>
+            <p>철거 전 상태 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-10.jpg" data-title="번호키 장착 준비" data-desc="프레임 타공 후 배선">
+          <button class="shot" type="button" aria-label="번호키 장착 준비 사진 크게 보기">
+            <img src="images/access-10.jpg" alt="번호키 장착 준비 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">47</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>번호키 장착 준비</h3>
+            <p>프레임 타공 후 배선</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="handle" data-kind="문고리" data-src="images/handle-10.jpg" data-title="골드 레버 시공" data-desc="레버 손잡이 교체 작업">
+          <button class="shot" type="button" aria-label="골드 레버 시공 사진 크게 보기">
+            <img src="images/handle-10.jpg" alt="골드 레버 시공 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">48</span><span class="bar" aria-hidden="true"></span><span>HANDLE</span></div>
+            <h3>골드 레버 시공</h3>
+            <p>레버 손잡이 교체 작업</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-09.jpg" data-title="그린 도어 키패드" data-desc="비밀번호 키패드 점등 확인">
+          <button class="shot" type="button" aria-label="그린 도어 키패드 사진 크게 보기">
+            <img src="images/lock-09.jpg" alt="그린 도어 키패드 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">49</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>그린 도어 키패드</h3>
+            <p>비밀번호 키패드 점등 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-10.jpg" data-title="월패드 배선 점검" data-desc="단자·배선 상태 확인">
+          <button class="shot" type="button" aria-label="월패드 배선 점검 사진 크게 보기">
+            <img src="images/video-10.jpg" alt="월패드 배선 점검 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">50</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>월패드 배선 점검</h3>
+            <p>단자·배선 상태 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-11.jpg" data-title="번호키 배선 확인" data-desc="설치 전 배선 극성 확인">
+          <button class="shot" type="button" aria-label="번호키 배선 확인 사진 크게 보기">
+            <img src="images/access-11.jpg" alt="번호키 배선 확인 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">51</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>번호키 배선 확인</h3>
+            <p>설치 전 배선 극성 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-10.jpg" data-title="도어락 + 인터폰" data-desc="도어락·인터폰 함께 시공">
+          <button class="shot" type="button" aria-label="도어락 + 인터폰 사진 크게 보기">
+            <img src="images/lock-10.jpg" alt="도어락 + 인터폰 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">52</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 + 인터폰</h3>
+            <p>도어락·인터폰 함께 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-11.jpg" data-title="비디오폰 배선 정리" data-desc="기존 배선 정리 후 연결">
+          <button class="shot" type="button" aria-label="비디오폰 배선 정리 사진 크게 보기">
+            <img src="images/video-11.jpg" alt="비디오폰 배선 정리 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">53</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>비디오폰 배선 정리</h3>
+            <p>기존 배선 정리 후 연결</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="access" data-kind="출입통제" data-src="images/access-12.jpg" data-title="전자석 잠금장치 + 전원장치" data-desc="출입통제 전원 구성">
+          <button class="shot" type="button" aria-label="전자석 잠금장치 + 전원장치 사진 크게 보기">
+            <img src="images/access-12.jpg" alt="전자석 잠금장치 + 전원장치 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">54</span><span class="bar" aria-hidden="true"></span><span>ACCESS</span></div>
+            <h3>전자석 잠금장치 + 전원장치</h3>
+            <p>출입통제 전원 구성</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-11.jpg" data-title="삼성 도어락 · 화이트 프레임" data-desc="화이트 도어 시공">
+          <button class="shot" type="button" aria-label="삼성 도어락 · 화이트 프레임 사진 크게 보기">
+            <img src="images/lock-11.jpg" alt="삼성 도어락 · 화이트 프레임 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">55</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>삼성 도어락 · 화이트 프레임</h3>
+            <p>화이트 도어 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="video" data-kind="비디오폰" data-src="images/video-12.jpg" data-title="도어카메라 모듈 점검" data-desc="카메라 모듈 분해 점검">
+          <button class="shot" type="button" aria-label="도어카메라 모듈 점검 사진 크게 보기">
+            <img src="images/video-12.jpg" alt="도어카메라 모듈 점검 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">56</span><span class="bar" aria-hidden="true"></span><span>VIDEO</span></div>
+            <h3>도어카메라 모듈 점검</h3>
+            <p>카메라 모듈 분해 점검</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-12.jpg" data-title="블랙 도어락" data-desc="현관 도어 교체 시공">
+          <button class="shot" type="button" aria-label="블랙 도어락 사진 크게 보기">
+            <img src="images/lock-12.jpg" alt="블랙 도어락 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">57</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>블랙 도어락</h3>
+            <p>현관 도어 교체 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-13.jpg" data-title="실버 도어락" data-desc="기존 도어락 철거 후 교체">
+          <button class="shot" type="button" aria-label="실버 도어락 사진 크게 보기">
+            <img src="images/lock-13.jpg" alt="실버 도어락 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">58</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>실버 도어락</h3>
+            <p>기존 도어락 철거 후 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-14.jpg" data-title="블랙 도어락 · 문틀 마감" data-desc="문틀까지 맞춘 설치">
+          <button class="shot" type="button" aria-label="블랙 도어락 · 문틀 마감 사진 크게 보기">
+            <img src="images/lock-14.jpg" alt="블랙 도어락 · 문틀 마감 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">59</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>블랙 도어락 · 문틀 마감</h3>
+            <p>문틀까지 맞춘 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-15.jpg" data-title="블랙 도어락 · 브라운 도어" data-desc="도어 색상에 맞춘 설치">
+          <button class="shot" type="button" aria-label="블랙 도어락 · 브라운 도어 사진 크게 보기">
+            <img src="images/lock-15.jpg" alt="블랙 도어락 · 브라운 도어 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">60</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>블랙 도어락 · 브라운 도어</h3>
+            <p>도어 색상에 맞춘 설치</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-16.jpg" data-title="디지털 도어락 점등" data-desc="키패드 점등 상태 확인">
+          <button class="shot" type="button" aria-label="디지털 도어락 점등 사진 크게 보기">
+            <img src="images/lock-16.jpg" alt="디지털 도어락 점등 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">61</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 점등</h3>
+            <p>키패드 점등 상태 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-17.jpg" data-title="디지털 도어락 설치" data-desc="설치 후 화면 확인">
+          <button class="shot" type="button" aria-label="디지털 도어락 설치 사진 크게 보기">
+            <img src="images/lock-17.jpg" alt="디지털 도어락 설치 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">62</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 설치</h3>
+            <p>설치 후 화면 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-18.jpg" data-title="디지털 도어락 · 공동현관" data-desc="공동현관 출입문 시공">
+          <button class="shot" type="button" aria-label="디지털 도어락 · 공동현관 사진 크게 보기">
+            <img src="images/lock-18.jpg" alt="디지털 도어락 · 공동현관 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">63</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 · 공동현관</h3>
+            <p>공동현관 출입문 시공</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-19.jpg" data-title="공동현관 키패드 도어락" data-desc="출입문 카드리더 포함">
+          <button class="shot" type="button" aria-label="공동현관 키패드 도어락 사진 크게 보기">
+            <img src="images/lock-19.jpg" alt="공동현관 키패드 도어락 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">64</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>공동현관 키패드 도어락</h3>
+            <p>출입문 카드리더 포함</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-20.jpg" data-title="도어락 잠금 테스트" data-desc="설치 후 잠금 동작 확인">
+          <button class="shot" type="button" aria-label="도어락 잠금 테스트 사진 크게 보기">
+            <img src="images/lock-20.jpg" alt="도어락 잠금 테스트 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">65</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 잠금 테스트</h3>
+            <p>설치 후 잠금 동작 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-21.jpg" data-title="도어락 본체 장착" data-desc="기존 타공 확인 후 고정">
+          <button class="shot" type="button" aria-label="도어락 본체 장착 사진 크게 보기">
+            <img src="images/lock-21.jpg" alt="도어락 본체 장착 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">66</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 본체 장착</h3>
+            <p>기존 타공 확인 후 고정</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-22.jpg" data-title="도어락 시공 중" data-desc="본체 고정 작업">
+          <button class="shot" type="button" aria-label="도어락 시공 중 사진 크게 보기">
+            <img src="images/lock-22.jpg" alt="도어락 시공 중 시공 사진" loading="lazy" width="860" height="860">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">67</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 시공 중</h3>
+            <p>본체 고정 작업</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-23.jpg" data-title="도어락 내부 점검" data-desc="배터리·모듈 상태 확인">
+          <button class="shot" type="button" aria-label="도어락 내부 점검 사진 크게 보기">
+            <img src="images/lock-23.jpg" alt="도어락 내부 점검 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">68</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 내부 점검</h3>
+            <p>배터리·모듈 상태 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-24.jpg" data-title="도어락 배터리 교체" data-desc="건전지 교체 후 동작 확인">
+          <button class="shot" type="button" aria-label="도어락 배터리 교체 사진 크게 보기">
+            <img src="images/lock-24.jpg" alt="도어락 배터리 교체 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">69</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 배터리 교체</h3>
+            <p>건전지 교체 후 동작 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-25.jpg" data-title="SUNC 도어락 키패드" data-desc="키패드 점등 확인">
+          <button class="shot" type="button" aria-label="SUNC 도어락 키패드 사진 크게 보기">
+            <img src="images/lock-25.jpg" alt="SUNC 도어락 키패드 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">70</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>SUNC 도어락 키패드</h3>
+            <p>키패드 점등 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-26.jpg" data-title="SUNC 도어락 시공" data-desc="본체 장착 작업">
+          <button class="shot" type="button" aria-label="SUNC 도어락 시공 사진 크게 보기">
+            <img src="images/lock-26.jpg" alt="SUNC 도어락 시공 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">71</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>SUNC 도어락 시공</h3>
+            <p>본체 장착 작업</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-27.jpg" data-title="HT 도어락 · 아파트 현관" data-desc="기존 도어락 교체">
+          <button class="shot" type="button" aria-label="HT 도어락 · 아파트 현관 사진 크게 보기">
+            <img src="images/lock-27.jpg" alt="HT 도어락 · 아파트 현관 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">72</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>HT 도어락 · 아파트 현관</h3>
+            <p>기존 도어락 교체</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-28.jpg" data-title="HT 도어락 설치 완료" data-desc="키패드·태그 인식 확인">
+          <button class="shot" type="button" aria-label="HT 도어락 설치 완료 사진 크게 보기">
+            <img src="images/lock-28.jpg" alt="HT 도어락 설치 완료 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">73</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>HT 도어락 설치 완료</h3>
+            <p>키패드·태그 인식 확인</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-29.jpg" data-title="디지털 도어락 점등 확인" data-desc="비밀번호 인식 테스트">
+          <button class="shot" type="button" aria-label="디지털 도어락 점등 확인 사진 크게 보기">
+            <img src="images/lock-29.jpg" alt="디지털 도어락 점등 확인 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">74</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 점등 확인</h3>
+            <p>비밀번호 인식 테스트</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-30.jpg" data-title="도어락 배선 마감" data-desc="프레임 내부 배선 정리">
+          <button class="shot" type="button" aria-label="도어락 배선 마감 사진 크게 보기">
+            <img src="images/lock-30.jpg" alt="도어락 배선 마감 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">75</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>도어락 배선 마감</h3>
+            <p>프레임 내부 배선 정리</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-31.jpg" data-title="디지털 도어락 완성" data-desc="레버형 도어락 마감">
+          <button class="shot" type="button" aria-label="디지털 도어락 완성 사진 크게 보기">
+            <img src="images/lock-31.jpg" alt="디지털 도어락 완성 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">76</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 완성</h3>
+            <p>레버형 도어락 마감</p>
+          </figcaption>
+        </figure>
+        <figure class="work" data-cat="lock" data-kind="도어락" data-src="images/lock-32.jpg" data-title="디지털 도어락 설치 완료" data-desc="설치 완료 후 촬영">
+          <button class="shot" type="button" aria-label="디지털 도어락 설치 완료 사진 크게 보기">
+            <img src="images/lock-32.jpg" alt="디지털 도어락 설치 완료 시공 사진" loading="lazy" width="860" height="1147">
+          </button>
+          <figcaption>
+            <div class="meta"><span class="num">77</span><span class="bar" aria-hidden="true"></span><span>LOCK</span></div>
+            <h3>디지털 도어락 설치 완료</h3>
+            <p>설치 완료 후 촬영</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="more-wrap" id="moreWrap">
+        <button class="more-btn" type="button" id="moreBtn" aria-controls="grid" aria-expanded="true">
+          시공 사례 더 보기 <span class="n">+12장</span>
+        </button>
+        <button class="more-all" type="button" id="moreAll">전체 보기</button>
       </div>
     </div>
   </section>
@@ -956,7 +1633,7 @@
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="시공 사진 크게 보기">
   <div class="lb-top">
-    <span class="lb-count" id="lbCount">01 / 11</span>
+    <span class="lb-count" id="lbCount">01 / 77</span>
     <button class="lb-close" type="button" id="lbClose" aria-label="닫기">
       <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
@@ -983,29 +1660,62 @@
 (function () {
   "use strict";
 
+  var PER = 12;
   var grid = document.getElementById("grid");
   var works = Array.prototype.slice.call(grid.querySelectorAll(".work"));
   var filters = Array.prototype.slice.call(document.querySelectorAll(".flt"));
+  var moreWrap = document.getElementById("moreWrap");
+  var moreBtn = document.getElementById("moreBtn");
+  var moreAll = document.getElementById("moreAll");
+  var moreNum = moreBtn.querySelector(".n");
 
-  /* ---------- filter ---------- */
-  var visible = works;
-  function applyFilter(cat) {
-    visible = [];
+  /* ---------- filter + 더 보기 ---------- */
+  var activeList = works.slice();
+  var visible = [];
+  var shown = 0;
+
+  function listFor(cat) {
+    return works.filter(function (w) {
+      return cat === "all" || w.getAttribute("data-cat") === cat;
+    });
+  }
+
+  function paint() {
+    visible = activeList.slice(0, shown);
     works.forEach(function (w) {
-      var on = cat === "all" || w.getAttribute("data-cat") === cat;
-      w.hidden = !on;
-      if (on) visible.push(w);
+      w.hidden = visible.indexOf(w) === -1;
     });
-    filters.forEach(function (b) {
-      var active = b.getAttribute("data-filter") === cat;
-      b.setAttribute("aria-pressed", active ? "true" : "false");
-    });
+    var rest = activeList.length - visible.length;
+    if (rest > 0) {
+      moreWrap.hidden = false;
+      moreNum.textContent = "+" + Math.min(PER, rest) + "장";
+      moreBtn.setAttribute("aria-expanded", "false");
+    } else {
+      moreWrap.hidden = true;
+      moreBtn.setAttribute("aria-expanded", "true");
+    }
     if (lbIndex >= visible.length) lbIndex = 0;
   }
-  filters.forEach(function (b) {
-    b.addEventListener("click", function () {
-      applyFilter(b.getAttribute("data-filter"));
+
+  function applyFilter(cat) {
+    activeList = listFor(cat);
+    shown = Math.min(PER, activeList.length);
+    filters.forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-filter") === cat ? "true" : "false");
     });
+    paint();
+  }
+
+  filters.forEach(function (b) {
+    b.addEventListener("click", function () { applyFilter(b.getAttribute("data-filter")); });
+  });
+  moreBtn.addEventListener("click", function () {
+    shown = Math.min(activeList.length, shown + PER);
+    paint();
+  });
+  moreAll.addEventListener("click", function () {
+    shown = activeList.length;
+    paint();
   });
 
   /* ---------- lightbox ---------- */
@@ -1056,8 +1766,7 @@
   }
 
   works.forEach(function (w) {
-    var shot = w.querySelector(".shot");
-    shot.addEventListener("click", function () { openLb(w); });
+    w.querySelector(".shot").addEventListener("click", function () { openLb(w); });
   });
   lbClose.addEventListener("click", closeLb);
   lbPrev.addEventListener("click", function () { step(-1); });
@@ -1072,7 +1781,7 @@
     else if (e.key === "ArrowRight") step(1);
   });
 
-  /* ---------- swipe on lightbox ---------- */
+  /* ---------- swipe ---------- */
   var sx = 0, sy = 0;
   lb.addEventListener("touchstart", function (e) {
     if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
