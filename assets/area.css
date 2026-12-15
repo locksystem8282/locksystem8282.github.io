@@ -167,24 +167,25 @@ svg{width:16px;height:16px;flex:0 0 auto}
 .grp h3{display:flex;align-items:baseline;gap:9px;color:var(--ink);font-size:14.5px;font-weight:700;letter-spacing:-.03em}
 .grp h3 span{font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.04em;color:var(--dim)}
 .dongs{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:8px}
-.dongs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;
+.dongs li{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;
   padding:6px 0;border-bottom:1px solid var(--line)}
 .dongs li:last-child{border-bottom:0}
-.dongs .d{font-size:14px;color:var(--ink);letter-spacing:-.02em;word-break:keep-all}
-.dongs .lk{display:flex;gap:6px;flex:0 0 auto}
+.dongs .d{font-size:14px;color:var(--ink);letter-spacing:-.02em;word-break:keep-all;
+  flex:1 1 4.5em;min-width:0}
+.dongs .lk{display:flex;flex-wrap:wrap;gap:5px;flex:0 1 auto;justify-content:flex-end}
 .dongs .lk a{font-size:11.5px;color:var(--body);border:1px solid var(--line-2);border-radius:3px;
   padding:1px 7px;white-space:nowrap;letter-spacing:-.01em}
 .dongs .lk a:hover{border-color:var(--ink);color:var(--ink)}
 /* 품목이 4개로 늘어 좁은 화면에서는 링크 줄을 따로 내린다 */
 @media (max-width:560px){
-  .dongs li{grid-template-columns:minmax(0,1fr);gap:3px;padding:8px 0}
-  .dongs .lk{flex-wrap:wrap}
+  .dongs li{padding:8px 0}
   .dongs .lk a{font-size:10.5px;padding:1px 5px}
 }
 @media (min-width:700px){
   .grps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
   .grp{break-inside:avoid}
-  .dongs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+  /* 품목 4개 링크가 한 줄에 들어가는 폭까지만 열을 늘린다 */
+  .dongs{grid-template-columns:repeat(auto-fill,minmax(330px,1fr));column-gap:24px}
 }
 .block-foot{margin-top:26px;font-size:12.5px;color:var(--dim);line-height:1.7;word-break:keep-all}
 
