@@ -175,6 +175,12 @@ svg{width:16px;height:16px;flex:0 0 auto}
 .dongs .lk a{font-size:11.5px;color:var(--body);border:1px solid var(--line-2);border-radius:3px;
   padding:1px 7px;white-space:nowrap;letter-spacing:-.01em}
 .dongs .lk a:hover{border-color:var(--ink);color:var(--ink)}
+/* 품목이 4개로 늘어 좁은 화면에서는 링크 줄을 따로 내린다 */
+@media (max-width:560px){
+  .dongs li{grid-template-columns:minmax(0,1fr);gap:3px;padding:8px 0}
+  .dongs .lk{flex-wrap:wrap}
+  .dongs .lk a{font-size:10.5px;padding:1px 5px}
+}
 @media (min-width:700px){
   .grps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
   .grp{break-inside:avoid}
